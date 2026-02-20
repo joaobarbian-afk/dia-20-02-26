@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+    background-color: rgb(23, 13, 32);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    width: 80vw;
+    height: 15vh;
+    background: rgb(138, 49, 160);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    color: white;
+    width: 40vw;
+    height: 10vh;
+    background-color: rgb(165, 96, 165);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.TextoUm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    gap: 15px;
+    width: 80vw;
+    height: 70vh;
+    display: flex;
+    justify-content: space-around;
+    background-color: #E86394;
+    align-items: center;
+}
+section {
+    color: white;
+    width: 50vw;
+    height: 40vh;
+    background-color: #C73D77;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+
+}
+.subtextoUm {
+  color: #F1F1F1;
+    width: 38vw;
+    height: 11vh;
+    align-items: flex-end;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6F4A85;
+}
+
+.TextoDois {
+    color: #F1F1F1;
+    width: 39vw;
+    height: 15vh;
+    align-items: flex-end;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3D3356;
+}
+
+.imagemUm {
+    color: #F1F1F1;
+    background-color: #C73D77;
+    width: 40vw;
+    height: 40vh;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+footer {
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    height: 10vh;
+    display: flex;
+    background-color: #6F4A85;
+     color: #F1F1F1;
+}
